@@ -22,33 +22,33 @@
     "augmented": 0
   },
   "device": "cpu",
-  "train_seconds": 358,
-  "labels": "221bd4432fb6",
+  "train_seconds": 497,
+  "labels": "18138ab6895c",
   "metrics": {
     "test_real": {
       "person": {
         "support": 21,
         "tp": 7,
-        "fp": 7,
-        "ap50": 36.5,
+        "fp": 6,
+        "ap50": 39.7,
         "recall": 33.3,
-        "precision": 50.0
+        "precision": 53.8
       },
       "car": {
         "support": 104,
-        "tp": 65,
-        "fp": 12,
-        "ap50": 71.9,
-        "recall": 62.5,
-        "precision": 84.4
+        "tp": 66,
+        "fp": 14,
+        "ap50": 72.4,
+        "recall": 63.5,
+        "precision": 82.5
       },
       "all": {
         "support": 125,
-        "tp": 72,
-        "fp": 19,
-        "ap50": 54.2,
-        "recall": 57.6,
-        "precision": 79.1
+        "tp": 73,
+        "fp": 20,
+        "ap50": 56.1,
+        "recall": 58.4,
+        "precision": 78.5
       }
     },
     "test_synth": {

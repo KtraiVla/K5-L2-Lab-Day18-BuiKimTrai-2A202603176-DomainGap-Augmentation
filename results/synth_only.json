@@ -20,8 +20,8 @@
     "augmented": 0
   },
   "device": "cpu",
-  "train_seconds": 392,
-  "labels": "221bd4432fb6",
+  "train_seconds": 620,
+  "labels": "18138ab6895c",
   "metrics": {
     "test_real": {
       "person": {
