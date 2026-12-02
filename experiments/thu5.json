@@ -1,0 +1,16 @@
+{
+  "note": "Loc 100 anh synthetic ban ngay va khong mua (night=0, rain=0) de giam domain gap anh sang so voi anh that.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0,
+    "rain": 0
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

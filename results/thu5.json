@@ -1,0 +1,83 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Loc 100 anh synthetic ban ngay va khong mua (night=0, rain=0) de giam domain gap anh sang so voi anh that.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0,
+      "rain": 0
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 518,
+  "labels": "221bd4432fb6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 4,
+        "fp": 8,
+        "ap50": 21.3,
+        "recall": 19.0,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 104,
+        "tp": 67,
+        "fp": 14,
+        "ap50": 69.5,
+        "recall": 64.4,
+        "precision": 82.7
+      },
+      "all": {
+        "support": 125,
+        "tp": 71,
+        "fp": 22,
+        "ap50": 45.4,
+        "recall": 56.8,
+        "precision": 76.3
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 92.6
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 99.3,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 2,
+        "ap50": 99.4,
+        "recall": 95.8,
+        "precision": 95.8
+      }
+    }
+  }
+}

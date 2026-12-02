@@ -1,0 +1,14 @@
+{
+  "note": "Su dung Mosaic de tang tinh da dang cua du lieu va cai thien kha nang nhan dien.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

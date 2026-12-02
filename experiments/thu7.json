@@ -1,0 +1,18 @@
+{
+  "note": "Tao them 1 ban sao cho anh that voi paste_person=2 de tang mau nguoi di bo tren nen duong that va can bang ty le anh that/synth.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "real",
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

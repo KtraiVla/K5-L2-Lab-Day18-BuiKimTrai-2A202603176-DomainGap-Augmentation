@@ -1,0 +1,12 @@
+{
+  "note": "Giam so anh synthetic xuong 100 de danh gia anh huong cua so luong du lieu.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

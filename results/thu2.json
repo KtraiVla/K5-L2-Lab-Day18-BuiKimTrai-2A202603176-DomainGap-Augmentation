@@ -1,0 +1,79 @@
+{
+  "name": "thu2",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giam so anh synthetic xuong 100 de danh gia anh huong cua so luong du lieu.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 349,
+  "labels": "221bd4432fb6",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 21,
+        "tp": 6,
+        "fp": 8,
+        "ap50": 31.4,
+        "recall": 28.6,
+        "precision": 42.9
+      },
+      "car": {
+        "support": 104,
+        "tp": 65,
+        "fp": 20,
+        "ap50": 65.4,
+        "recall": 62.5,
+        "precision": 76.5
+      },
+      "all": {
+        "support": 125,
+        "tp": 71,
+        "fp": 28,
+        "ap50": 48.4,
+        "recall": 56.8,
+        "precision": 71.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}
